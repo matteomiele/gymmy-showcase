@@ -86,21 +86,23 @@ Multi-tenancy is planned after the staging test with the first trainer.
 
 > Screens use demo data. No real client appears in this repository.
 
+![Trainer dashboard](assets/screens/desktop/00-overview.jpg)
+
 ### Desktop
 
-| Public homepage | Client home |
+| Trainer dashboard | Programmes Kanban |
 |---|---|
-| ![Public homepage](assets/screens/desktop/01-homepage.png) | ![Client home](assets/screens/desktop/02-client-home.png) |
-| **Programme page** | **Trainer dashboard** |
-| ![Programme page](assets/screens/desktop/03-programme.png) | ![Trainer dashboard](assets/screens/desktop/04-trainer-dashboard.png) |
-| **Trainer Kanban** | **Credits top-up** |
-| ![Trainer Kanban](assets/screens/desktop/05-trainer-kanban.png) | ![Credits top-up](assets/screens/desktop/06-credits-top-up.png) |
+| ![Trainer dashboard](assets/screens/desktop/01-trainer-dashboard.jpg) | ![Programmes Kanban](assets/screens/desktop/02-programmes-kanban.jpg) |
+| **Clients** | **Request with video feedback** |
+| ![Clients](assets/screens/desktop/03-clients.jpg) | ![Request with video feedback](assets/screens/desktop/04-request-video.jpg) |
+| **Payment confirmation** | **Account activation** |
+| ![Payment confirmation](assets/screens/desktop/05-payment-confirm.jpg) | ![Account activation](assets/screens/desktop/06-account-activation.jpg) |
 
 ### Mobile
 
-| Login | Client home | Programme | Requests |
-|---|---|---|---|
-| ![Login](assets/screens/mobile/01-login.png) | ![Client home](assets/screens/mobile/02-client-home.png) | ![Programme](assets/screens/mobile/03-programme.png) | ![Requests](assets/screens/mobile/04-requests.png) |
+| Client programme | Client profile | Trainer home |
+|---|---|---|
+| ![Client programme](assets/screens/mobile/01-client-programme.jpg) | ![Client profile](assets/screens/mobile/02-client-profile.jpg) | ![Trainer home](assets/screens/mobile/03-trainer-home.jpg) |
 
 ## Design system
 
@@ -113,9 +115,6 @@ The interface starts in Figma and stays in sync with the code.
 - **Type.** Geist for text and UI, Geist Mono for numbers, dates and metadata.
 - **Motion.** Short presets in one file, spring physics with Motion, full respect for `prefers-reduced-motion`.
 
-| Tokens | Components |
-|---|---|
-| ![Tokens](assets/design-system/tokens.png) | ![Components](assets/design-system/components.png) |
 
 ## Tech stack
 
